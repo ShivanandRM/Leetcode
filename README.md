@@ -41,6 +41,7 @@
 | [0189-rotate-array](https://github.com/ShivanandRM/Leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/ShivanandRM/Leetcode/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/ShivanandRM/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/ShivanandRM/Leetcode/tree/master/0212-word-search-ii) |
 | [0216-combination-sum-iii](https://github.com/ShivanandRM/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/ShivanandRM/Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/ShivanandRM/Leetcode/tree/master/0229-majority-element-ii) |
@@ -139,6 +140,7 @@
 | [0076-minimum-window-substring](https://github.com/ShivanandRM/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/ShivanandRM/Leetcode/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/ShivanandRM/Leetcode/tree/master/0131-palindrome-partitioning) |
+| [0212-word-search-ii](https://github.com/ShivanandRM/Leetcode/tree/master/0212-word-search-ii) |
 | [0344-reverse-string](https://github.com/ShivanandRM/Leetcode/tree/master/0344-reverse-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ShivanandRM/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/ShivanandRM/Leetcode/tree/master/0567-permutation-in-string) |
@@ -218,6 +220,7 @@
 | [0054-spiral-matrix](https://github.com/ShivanandRM/Leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/ShivanandRM/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/ShivanandRM/Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0212-word-search-ii](https://github.com/ShivanandRM/Leetcode/tree/master/0212-word-search-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ShivanandRM/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0832-flipping-an-image](https://github.com/ShivanandRM/Leetcode/tree/master/0832-flipping-an-image) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/ShivanandRM/Leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -311,6 +314,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ShivanandRM/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0212-word-search-ii](https://github.com/ShivanandRM/Leetcode/tree/master/0212-word-search-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -460,6 +464,7 @@
 | [0078-subsets](https://github.com/ShivanandRM/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ShivanandRM/Leetcode/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/ShivanandRM/Leetcode/tree/master/0131-palindrome-partitioning) |
+| [0212-word-search-ii](https://github.com/ShivanandRM/Leetcode/tree/master/0212-word-search-ii) |
 | [0216-combination-sum-iii](https://github.com/ShivanandRM/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/ShivanandRM/Leetcode/tree/master/0494-target-sum) |
 ## Knapsack Problem
